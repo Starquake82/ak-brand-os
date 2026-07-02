@@ -1,9 +1,6 @@
-<p align="center">
-  <img src="assets/logo/AK_logo_orange.png" alt="AK logo" width="160">
-</p>
 
-<h1 align="center">AK Brand OS</h1>
-<p align="center"><em>Structured Diagnosis for Business, Systems &amp; AI.</em></p>
+<h1 align="left">AK Brand OS</h1>
+<p align="left"><em>Unified Design System, Built with AI — From Docs & Dashboards to Web</em></p>
 
 ## 1. Overview
 
